@@ -90,6 +90,38 @@ Ao final do desenvolvimento, foram produzidos os seguintes materiais:
 
 O projeto demonstra a aplicação integrada de conceitos de PCM, gestão de ativos, análise de dados e melhoria contínua, desde a estruturação das informações até a elaboração de recomendações gerenciais.
 
+## Dashboards
+
+### Visão geral da Manutenção
+
+Este dashboard apresenta uma visão geral sobre os principais indicadores e dados das dimensões do estudo, visando demonstrar de forma rápida a situação atual da manutenção.
+
+![Dashboard geral](Imagens/dashboard_visaogeral.png)
+
+### Planejamento e Programação
+
+Este dashboard apresenta os dados e indicadores da dimensão de planejamento, mostrando a evolução temporal das ordens de serviço, a comparação entre setores, e os motivos para a não execução de atividades programadas.
+
+![Dashboard de planejamento](Imagens/dashboard_planejamento.png)
+
+### Controle
+
+Este dashboard apresenta os dados e indicadores da dimensão de controle, mostrando o backlog e a sua evolução temporal, o retrabalho, a proporção de manutenções corretivas, e a comparação entre setores e entre graus de criticidade.
+
+![Dashboard de controle](Imagens/dashboard_controle.png)
+
+### Confiabilidade dos Ativos
+
+Este dashboard apresenta os dados e indicadores da dimensão de desempenho operacional, mostrando MTBF, MTTR, disponibilidade e indisponibilidade geral da planta, além de mostrar dados individuais de equipamentos e os principais modos de falha relatados nas ordens de serviço.
+
+![Dashboard operacional](Imagens/dashboard_confiabilidade.png)
+
+### Custos
+
+Este dashboard apresenta os dados de custos de manutenção, mostrando o custo total, de mão de obra e de materiais, além de mostrar comparações entre equipamentos, setores, por tipo de manutenção e a evolução temporal dos custos.
+
+![Dashboard de Custos](Imagens/dashboard_custos.png)
+
 ## Observações
 
 A Alfa Alimentos S.A. é uma empresa fictícia, e todas as informações operacionais, equipamentos, ordens de serviço, custos e indicadores utilizados no projeto são simulados.
